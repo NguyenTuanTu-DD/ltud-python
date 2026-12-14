@@ -13,5 +13,5 @@ def tinh_gia_ve(tuoi1,gia_goc=80000):
         gia_ve = gia_ve * 0.7
         return gia_goc * 0.7
 
-print(round(tinh_gia_ve(tuoi),0))
-print(round(gia_ve,0))
+print(f"{tinh_gia_ve(tuoi):.0f}")
+print(f"{round(gia_ve):.0f}")
