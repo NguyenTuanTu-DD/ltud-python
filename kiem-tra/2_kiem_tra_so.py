@@ -2,7 +2,7 @@ import math
 
 def la_so_chinh_phuong(n):
     so = math.sqrt(n)
-    if(math.ceil(so) == n):
+    if(math.ceil(so)**2 == n):
         return True
     else:
         return False
