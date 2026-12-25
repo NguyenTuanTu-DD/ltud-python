@@ -1,5 +1,4 @@
 import math
-
 tong_chi_phi = 0
 def la_hinh_thang_can(a,b,c):
     if(a>b>0 and c>(a-b)/2):

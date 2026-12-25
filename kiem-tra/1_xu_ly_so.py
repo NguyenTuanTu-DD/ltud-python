@@ -1,5 +1,4 @@
 import math
-
 try:
     so = int(input("Nhập vào 1 số nguyên dương: "))
 except ValueError:
