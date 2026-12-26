@@ -1,5 +1,3 @@
-
-
 def thong_ke_chu_so(n):
     if(n >= -1):
         if( n == 0):
